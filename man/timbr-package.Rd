@@ -18,11 +18,11 @@ Useful links:
 
 }
 \author{
-\strong{Maintainer}: Mizuki Uchida \email{uchidamizuki@vivaldi.net}
+\strong{Maintainer}: Mizuki Uchida \email{dev@uchidamizuki.com}
 
 Authors:
 \itemize{
-  \item Mizuki Uchida \email{uchidamizuki@vivaldi.net}
+  \item Mizuki Uchida \email{dev@uchidamizuki.com}
 }
 
 }
