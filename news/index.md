@@ -2,6 +2,7 @@
 
 ## timbr (development version)
 
+- Updated the maintainer email address to <dev@uchidamizuki.com>.
 - New “Introduction to timbr” article on the package website walks
   through creating forests, hierarchical aggregation, combining forests,
   and
