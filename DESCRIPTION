@@ -6,7 +6,7 @@ Authors@R:
     person(
         given = "Mizuki", 
         family = "Uchida", 
-        email = "uchidamizuki@vivaldi.net", 
+        email = "dev@uchidamizuki.com", 
         role = c("aut", "cre")
     )
 Description: Provides data frames for forest or tree data structures. You can 
